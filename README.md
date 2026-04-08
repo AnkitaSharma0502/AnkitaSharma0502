@@ -1,8 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-Aspiring Data Analyst with a strong foundation in Data Science, passionate about transforming data into meaningful insights to solve real-world problems. Skilled in Python, Java, and SQL, with hands-on experience through academic and project-based work.
-
+I enjoy working on problems that require thinking, analysis, and practical solutions. What draws me to Data Science and AI/ML is the ability to use data not just to understand what’s happening, but to build something meaningful from it. I’m strengthening my skills in Statistics, DBMS, Python, SQL, and Java through continuous learning and hands-on project work.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ankita-sharma04) 
